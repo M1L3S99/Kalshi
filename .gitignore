@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+*.db
+.pytest_cache/
+report.html
+demo_report.html

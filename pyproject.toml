@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalshi-scanner"
+version = "0.1.0"
+description = "Scan Kalshi's public trade tape for cross-market win patterns near real-world events"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28"]
+
+[project.scripts]
+kalshi-scanner = "kalshi_scanner.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["kalshi_scanner*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
